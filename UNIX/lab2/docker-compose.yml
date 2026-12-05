@@ -1,0 +1,9 @@
+services:
+  worker:
+    build: .
+    restart: always
+    volumes:
+      - shared_volume:/data
+
+volumes:
+  shared_volume:
